@@ -8,6 +8,8 @@ tags:
   - "conta de luz"
   - "economia de energia"
   - "embu das artes"
+cover: "/blog/consumo-de-eletrodomesticos-geladeira-chuveiro-ar-condicionado.webp"
+coverAlt: "Geladeira, chuveiro e ar-condicionado: entenda o consumo de eletrodomésticos na sua conta"
 author: "Denis Costa"
 draft: false
 ---
