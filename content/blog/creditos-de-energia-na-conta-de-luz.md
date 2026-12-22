@@ -1,5 +1,5 @@
 ---
-title: "Como entender os créditos de energia na conta de luz após a adesão"
+title: "Entendendo os créditos na conta de luz após a adesão"
 description: "Entenda como os créditos de energia na conta de luz aparecem na sua fatura em Embu das Artes e como funciona a compensação pela Lei 14.300/2022."
 date: "2026-12-07"
 slug: "creditos-de-energia-na-conta-de-luz"
@@ -10,9 +10,8 @@ tags:
   - "Embu das Artes"
   - "energia por assinatura"
 cover: "/blog/creditos-de-energia-na-conta-de-luz.webp"
-coverAlt: "Conta de luz sobre uma mesa ao lado de um modelo de painel solar"
-coverCredit: "A close-up of a photovoltaic cell panel attached to the roof of a house for an experiment to convert solar energy into electricity. The experiment is being conducted by the Engineer - DPLA - a08ce5..."
-coverCreditUrl: "https://commons.wikimedia.org/wiki/File:A_close-up_of_a_photovoltaic_cell_panel_attached_to_the_roof_of_a_house_for_an_experiment_to_convert_solar_energy_into_electricity._The_experiment_is_being_conducted_by_the_Engineer_-_DPLA_-_a08ce5d14c7c1e37beced568cc6c4968.jpeg"
+coverAlt: "Painel solar no telhado"
+coverCredit: "Imagem gerada por IA"
 author: "Denis Costa"
 draft: false
 ---
